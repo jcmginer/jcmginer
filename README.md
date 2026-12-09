@@ -17,7 +17,7 @@
 
 Diseño y construyo **automatizaciones y agentes con LLMs que funcionan en producción**. Desde 2024 llevo proyectos de principio a fin para empresas reales: analizo el proceso con el cliente, diseño la solución, la construyo, la despliego, la mantengo y mido cuántas horas ahorra.
 
-Antes fui **desarrollador backend en Tappx** y, durante más de 10 años, **electromecánico** (los últimos como jefe de taller con un equipo de 6 personas). Del taller me traje el método: **diagnosticar antes de tocar y no dar nada por arreglado hasta verlo funcionar.**
+Antes fui **desarrollador backend en Tappx** y, durante más de 10 años, **electromecánico oficial de primera** (cubriendo el taller, con un equipo de 6 personas, cuando faltaba el encargado). Del taller me traje el método: **diagnosticar antes de tocar y no dar nada por arreglado hasta verlo funcionar.**
 
 Trabajo con IA cada día, con criterio técnico para saber cuándo lo que propone está mal, sobre todo en seguridad y datos personales.
 
@@ -74,7 +74,7 @@ Embudos, agendas, cobros, contratos con firma y seguimiento por WhatsApp para ac
 
 Rutinas nocturnas que revisan el estado de los proyectos, agentes que construyen y prueban código, y un bot de Telegram para dar órdenes y recibir avisos.
 
-**→ Memoria local y límites de seguridad** (lista negra de comandos, nada sale sin revisión).
+**→ Memoria local y límites de seguridad.**
 
 </td>
 </tr>
@@ -87,12 +87,12 @@ Rutinas nocturnas que revisan el estado de los proyectos, agentes que construyen
 ### 🧭 Trayectoria
 
 ```text
-2024 ─ 2026   Consultor de automatización con IA · autónomo, remoto
-              Proyectos de punta a punta para pymes · programa mensual de acompañamiento en IA
+2024 ─ hoy    Consultor y desarrollador de automatización con IA · autónomo, remoto
+              Proyectos de punta a punta para pymes · programa mensual de adopción de IA
 2023 ─ 2024   Desarrollador backend · Tappx (Technical Account Management)
               PHP · MySQL · MariaDB · integraciones con partners · scheduler de informes
 2022 ─ 2023   Máster en Desarrollo de Software · Assembler Institute (1.200 h)
-2010 ─ 2022   Electromecánico → jefe de taller · RODI Motor Services · equipo de 6
+2010 ─ 2022   Electromecánico oficial de primera · RODI Motor Services
 ```
 
 ---
@@ -107,7 +107,7 @@ Rutinas nocturnas que revisan el estado de los proyectos, agentes que construyen
 ![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 
-<sub>Function calling · salidas estructuradas · extracción de documentos · agentes con herramientas</sub>
+<sub>Function calling · prompt engineering · salidas estructuradas · extracción de documentos · agentes con herramientas</sub>
 
 **⚙️ Automatización e integraciones**
 
@@ -125,7 +125,6 @@ Rutinas nocturnas que revisan el estado de los proyectos, agentes que construyen
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
@@ -135,10 +134,9 @@ Rutinas nocturnas que revisan el estado de los proyectos, agentes que construyen
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux VPS](https://img.shields.io/badge/Linux_VPS-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare_DNS-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![SSH](https://img.shields.io/badge/SSH_·_DNS-4D4D4D?style=for-the-badge&logo=gnubash&logoColor=white)
 
 ---
 
