@@ -112,20 +112,20 @@
   <circle cx="30" cy="23" r="5" fill="#ff5f57"/>
   <circle cx="47" cy="23" r="5" fill="#febc2e"/>
   <circle cx="64" cy="23" r="5" fill="#28c840"/>
-  <text x="90" y="27" class="prompt">jcmginer@iautopymes:~$</text>
+  <text x="90" y="27" class="prompt">jcmginer@github:~$</text>
 
   <!-- Main title -->
   <text x="400" y="88" text-anchor="middle" class="glow">JUAN CARLOS MANZANERA GINER</text>
   <text x="400" y="88" text-anchor="middle" class="title line1">JUAN CARLOS MANZANERA GINER</text>
 
   <!-- Subtitle -->
-  <text x="400" y="118" text-anchor="middle" class="subtitle line2">FOUNDER &amp; TECH LEAD @ IAutoPYMES</text>
+  <text x="400" y="118" text-anchor="middle" class="subtitle line2">DESARROLLADOR DE IA Y AUTOMATIZACIÓN</text>
 
   <!-- Animated typing line -->
   <text x="30" y="158" class="prompt">&gt;&gt; </text>
-  <text x="68" y="158" class="typing t1">Building automations that run while I sleep...</text>
-  <text x="68" y="158" class="typing t2">n8n + Docker + LLMs = production-ready workflows</text>
-  <text x="68" y="158" class="typing t3">Self-hosted infra. Real clients. Zero buzzwords.</text>
-  <text x="68" y="158" class="typing t4">Turning manual processes into automated systems.</text>
+  <text x="68" y="158" class="typing t1">Agentes de IA y automatizaciones en producción...</text>
+  <text x="68" y="158" class="typing t2">n8n + LLMs + APIs = procesos que funcionan solos</text>
+  <text x="68" y="158" class="typing t3">Nada está arreglado hasta verlo funcionar.</text>
+  <text x="68" y="158" class="typing t4">Buscando equipo · remoto desde España</text>
   <rect x="595" y="144" width="10" height="18" class="cursor"/>
 </svg>
