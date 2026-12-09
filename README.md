@@ -149,18 +149,6 @@ Rutinas nocturnas que revisan el estado de los proyectos, agentes que construyen
 
 ---
 
-### 📊 Stats
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://pixel-profile.vercel.app/api/github-stats?username=jcmginer&screen_effect=true&theme=blue_chill"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://pixel-profile.vercel.app/api/github-stats?username=jcmginer&theme=summer"/>
-  <img alt="GitHub Stats" src="https://pixel-profile.vercel.app/api/github-stats?username=jcmginer&screen_effect=true&theme=blue_chill" height="200"/>
-</picture>
-</div>
-
----
-
 ### ⚡ Fuera del teclado
 
 Motor 🏁 &nbsp;·&nbsp; Gaming 🎮 &nbsp;·&nbsp; Gatos 🐈
