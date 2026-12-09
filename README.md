@@ -15,7 +15,7 @@
 
 ### 👾 Sobre mí
 
-Diseño y construyo **automatizaciones y agentes con LLMs que funcionan en producción**. Desde 2024 llevo proyectos de principio a fin para empresas reales: analizo el proceso con el cliente, diseño la solución, la construyo, la despliego, la mantengo y mido cuántas horas ahorra.
+Diseño y construyo **automatizaciones y agentes con LLMs que funcionan en producción**. Entre 2024 y 2026 llevé proyectos de principio a fin para empresas reales: analizar el proceso con el cliente, diseñar la solución, construirla, desplegarla, mantenerla y medir cuántas horas ahorra.
 
 Antes fui **desarrollador backend en Tappx** y, durante más de 10 años, **electromecánico oficial de primera** (cubriendo el taller, con un equipo de 6 personas, cuando faltaba el encargado). Del taller me traje el método: **diagnosticar antes de tocar y no dar nada por arreglado hasta verlo funcionar.**
 
@@ -42,7 +42,7 @@ Trabajo con IA cada día, con criterio técnico para saber cuándo lo que propon
 
 Las notarías enviaban un único PDF con hasta 30 expedientes mezclados. Ahora se separan y archivan solos desde que llega el correo.
 
-**→ 15-20 h/mes menos de trabajo manual.** En ampliación: extracción de datos de escrituras con IA procesada en la UE.
+**→ 15-20 h/mes menos de trabajo manual.**
 
 </td>
 <td width="50%" valign="top">
@@ -87,7 +87,7 @@ Rutinas nocturnas que revisan el estado de los proyectos, agentes que construyen
 ### 🧭 Trayectoria
 
 ```text
-2024 ─ hoy    Consultor y desarrollador de automatización con IA · autónomo, remoto
+2024 ─ 2026   Consultor y desarrollador de automatización con IA · autónomo, remoto
               Proyectos de punta a punta para pymes · programa mensual de adopción de IA
 2023 ─ 2024   Desarrollador backend · Tappx (Technical Account Management)
               PHP · MySQL · MariaDB · integraciones con partners · scheduler de informes
