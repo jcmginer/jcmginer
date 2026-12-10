@@ -26,7 +26,7 @@ Trabajo con IA cada día, con criterio técnico para saber cuándo lo que propon
 ### 🎯 Qué busco
 
 - Puestos de **AI Automation Engineer**, **desarrollador de automatizaciones y agentes con IA** o **ingeniero de integraciones y automatización**.
-- En un **equipo donde la IA se ponga en producción**, no solo en demos.
+- Un equipo que ponga la IA **en producción**, no solo en demos.
 - Aporto la parte técnica **y** la de entender el negocio: hablar con quien tiene el problema y convertirlo en un sistema que se mantiene.
 
 ---
