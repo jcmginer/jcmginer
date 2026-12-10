@@ -6,7 +6,7 @@
 
 <div align="center">
 
-![Disponible](https://img.shields.io/badge/Disponible-Remoto_desde_España-%2300ff88?style=for-the-badge&labelColor=0d1117)
+![Disponible](https://img.shields.io/badge/Disponible-Abierto_a_nuevos_retos-%2300ff88?style=for-the-badge&labelColor=0d1117)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%2300ff88?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/juancarlosmanzaneraginer)
 
 </div>
