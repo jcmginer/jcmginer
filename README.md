@@ -26,7 +26,7 @@ Trabajo con IA cada día, con criterio técnico para saber cuándo lo que propon
 ### 🎯 Qué busco
 
 - Puestos de **AI Automation Engineer**, **desarrollador de automatizaciones y agentes con IA** o **ingeniero de integraciones y automatización**.
-- **En remoto desde España**, en un equipo donde la IA se ponga en producción, no solo en demos.
+- En un **equipo donde la IA se ponga en producción**, no solo en demos.
 - Aporto la parte técnica **y** la de entender el negocio: hablar con quien tiene el problema y convertirlo en un sistema que se mantiene.
 
 ---
@@ -87,7 +87,7 @@ Rutinas nocturnas que revisan el estado de los proyectos, agentes que construyen
 ### 🧭 Trayectoria
 
 ```text
-2024 ─ 2026   Consultor y desarrollador de automatización con IA · autónomo, remoto
+2024 ─ 2026   Consultor y desarrollador de automatización con IA · autónomo
               Proyectos de punta a punta para pymes · programa mensual de adopción de IA
 2023 ─ 2024   Desarrollador backend · Tappx (Technical Account Management)
               PHP · MySQL · MariaDB · integraciones con partners · scheduler de informes
